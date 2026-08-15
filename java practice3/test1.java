@@ -27,13 +27,13 @@ class test1 {
         avg = scanner.nextInt();
 
         if (avg >= 80) {
-            System.out.println("A " + " will be" + name + "'s grade " + grade);
+            System.out.println("A " + " will be" + name + "'s grade " + grade + avg);
         } else if (avg >= 70 && avg < 80) {
-            System.out.println("B " + " will be" + name + "'s grade " + grade);
+            System.out.println("B " + " will be" + name + "'s grade " + grade + avg);
         } else if (avg >= 60 && avg < 70) {
-            System.out.println("C " + " will be" + name + "'s grade " + grade);
+            System.out.println("C " + " will be" + name + "'s grade " + grade + avg);
         } else {
-            System.out.println("F " + " will be" + name + "'s grade " + grade);
+            System.out.println("F " + " will be" + name + "'s grade " + grade + avg);
         }
         scanner.close();
     }
